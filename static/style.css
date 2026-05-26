@@ -1,0 +1,203 @@
+/* =====================================================================
+   WarePilot – Globale Stile
+   ===================================================================== */
+
+/* Seitenhintergrund */
+body, .q-page {
+  background: #f1f5f9;
+}
+
+/* ---- SEITENLEISTE (Sidebar) ---- */
+.seitenleiste {
+  width: 220px;
+  min-height: 100vh;
+  background: #1a1f2e;
+  display: flex;
+  flex-direction: column;
+}
+
+.seitenleiste-logo {
+  padding: 20px 18px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.seitenleiste-logo-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+}
+
+/* ---- NAVIGATIONSBEREICH ---- */
+.nav-bereich {
+  padding: 14px 10px 0;
+  flex: 1;
+}
+
+.nav-abschnitt-titel {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.35);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0 8px 6px;
+}
+
+.nav-eintrag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s, color 0.15s;
+  margin-bottom: 2px;
+}
+
+.nav-eintrag:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.nav-eintrag.aktiv {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+}
+
+.nav-eintrag .nav-symbol {
+  font-size: 18px;
+  width: 22px;
+  text-align: center;
+}
+
+/* Untermenü eingerückt */
+.nav-untermenue {
+  margin-left: 32px;
+}
+
+.nav-untermenue .nav-eintrag {
+  font-size: 13px;
+  padding: 8px 10px;
+}
+
+/* ---- FUSSZEILE SEITENLEISTE ---- */
+.seitenleiste-fusszeile {
+  padding: 14px 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ---- KOPFLEISTE (Topbar) ---- */
+.kopfleiste {
+  height: 60px;
+  background: white;
+  box-shadow: 0 1px 0 #e2e8f0;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 16px;
+}
+
+.kopfleiste-titel {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  flex: 1;
+}
+
+.kopfleiste-suche input {
+  border: none;
+  outline: none;
+  background: #f1f5f9;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 14px;
+  width: 220px;
+}
+
+/* ---- INHALTSBEREICH ---- */
+.inhaltsbereich {
+  padding: 28px;
+}
+
+/* ---- SEITENTITEL ---- */
+.seiten-titel {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.seiten-untertitel {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+/* ---- KARTE (weißer Container) ---- */
+.karte {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  padding: 24px;
+}
+
+/* ---- STATISTIK-BOXEN ---- */
+.statistik-raster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.statistik-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.statistik-beschriftung {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.statistik-wert {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* ---- WERKZEUGLEISTE (Button-Leiste) ---- */
+.werkzeugleiste {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* ---- TABELLE ---- */
+.q-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  font-weight: 700;
+  background: #f8fafc;
+}
+
+.q-table tbody td {
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.q-table tbody tr:hover {
+  background: #f8fbff;
+}

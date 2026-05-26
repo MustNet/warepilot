@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+.buildvenv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local app/runtime data
+.nicegui/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE/editor
+.idea/
+.vscode/
+.claude/
+
+# OS files
+Thumbs.db
+.DS_Store
